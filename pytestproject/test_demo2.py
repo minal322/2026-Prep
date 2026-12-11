@@ -1,6 +1,6 @@
 import time
 import pytest
-def test_firsttest():
+def test_firsttest(setup):
     print("Hello ")
 
 @pytest.mark.skip
