@@ -1,6 +1,6 @@
 import pytest
 
-@pytest.fixture
+@pytest.fixture(scope="class")
 def dbconn():
     print("Opening a Database connection")
 
