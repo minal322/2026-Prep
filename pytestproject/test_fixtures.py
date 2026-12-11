@@ -28,6 +28,12 @@ def test_third(setup):
     print("Third test")
 
 
-def test_fourth():
-    '''No fixture is passed as argument so fixture will not run for this test teardown as well'''
+def test_fourth(setup,dbconn):
+    '''Two fixtured are passed as an argument to this test both fixture will execute first setup 2nd dbconn'''
     print("Fourth test")
+
+
+
+def test_fourth(setup,dbconn):
+    '''No fixture is passed as argument so fixture will not run for this test teardown as well'''
+    print("Fifth test")
