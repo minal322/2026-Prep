@@ -14,7 +14,9 @@ def multipleBrowsers(request):
     
     return request.param   #return object.params
 
-@pytest.fixture(params=[("chrome","Minal", "pwd@123", "minal322@gmail.com", "female"),("firefox","abc", "pwd@123", "abc@gmail.com", "male"),("Edge","dfg", "pwd@123", "tyu@gmail.com", "female")])
+@pytest.fixture(params=[("chrome","Minal", "pwd@123", "minal322@gmail.com", "female"),
+                        ("firefox","abc", "pwd@123", "abc@gmail.com", "male"),
+                        ("Edge","dfg", "pwd@123", "tyu@gmail.com", "female")])
 def multipleBrowserUserData(request):
     print("This fixture is to test data on multiple browsers")
 

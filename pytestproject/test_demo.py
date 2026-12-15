@@ -8,5 +8,5 @@ def test_name():
 
 
 def test_secondtest():
-   # time.sleep(30)
+    time.sleep(30)
     print("this is my second pytest ")
