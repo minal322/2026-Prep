@@ -1,27 +1,3 @@
-# Level 3 – Parametrization and Markers
-# 14. Use @pytest.mark.parametrize to test addition with multiple inputs.
-# 15. Parametrize a login test with valid and invalid credentials (using a simple Python function, no API).
-# 16. Apply multiple markers to test cases.
-# 17. Skip a test using pytest.mark.skip.
-# 18. Skip a test conditionally using pytest.mark.skipif.
-# 19. Use pytest.mark.xfail for an expected failure.
-
-
-
-# Level 4 – Advanced Pytest
-# 20. Write a custom Pytest command-line option using pytest_addoption.
-# 21. Implement a custom fixture that reads a value from the command line.
-# 22. Write a hook to print a message before test execution.
-# 23. Execute tests in a specific order.
-# 24. Generate an HTML report.
-# 25. Run tests in parallel using pytest-xdist.
-# 26. Use pytest.raises() to validate exceptions.
-# 27. Use monkeypatch to replace a function during testing.
-# 28. Write a custom assertion helper.
-# 29. Configure test discovery using pytest.ini.
-# 30. Write a complete mini Pytest framework with fixtures, parametrization, markers and conftest.
-
-
 # Level 2 – Fixtures
 # 7. Create a fixture to initialize a browser-like resource before a test.
 import pytest
